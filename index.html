@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BitValue Ltd: software products, designed with care</title>
+<meta name="description" content="BitValue Ltd is an independent software company in London that designs and builds web and mobile products.">
+<style>
+:root{--bg:#f6f5f1;--card:#fdfcfa;--ink:#141821;--soft:#585e69;--line:#e1ded6;--accent:#4f46e5;--glow:#7a88ff33}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1218;--card:#171b23;--ink:#ecebe6;--soft:#a0a6b1;--line:#282d37;--accent:#99a3ff;--glow:#7a88ff26}}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:radial-gradient(900px 480px at 80% -80px,var(--glow),transparent) no-repeat,var(--bg);color:var(--ink);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1040px;margin:0 auto;padding:0 22px}
+a{color:inherit}
+header{display:flex;justify-content:space-between;align-items:center;padding:22px 0}
+.mark{font-weight:750;letter-spacing:-.02em;font-size:20px;text-decoration:none}
+.mark b{color:var(--accent)}
+.btn{display:inline-block;text-decoration:none;font-weight:600;font-size:15px;padding:11px 20px;border-radius:99px;border:1px solid var(--line);background:var(--card)}
+.btn.main{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.hero{padding:72px 0 88px}
+h1{text-wrap:balance;font-size:clamp(40px,8vw,76px);line-height:1.03;letter-spacing:-.035em;max-width:15ch}
+.lead{color:var(--soft);font-size:19px;max-width:46ch;margin:22px 0 32px}
+.row{display:flex;gap:12px;flex-wrap:wrap}
+h2{font-size:clamp(28px,4.5vw,40px);letter-spacing:-.025em;line-height:1.15}
+.card{background:var(--card);border:1px solid var(--line);border-radius:24px}
+.product{display:grid;grid-template-columns:1fr 1fr;gap:40px;padding:44px;align-items:center}
+.tag{font-size:13px;font-weight:650;color:var(--accent);margin-bottom:10px}
+.product p{color:var(--soft);margin:16px 0 26px}
+figure img{display:block;width:100%;height:auto;border-radius:16px;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--soft);margin-top:10px;text-align:center}
+section{padding:0 0 88px}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:28px}
+.three div{padding:26px}
+h3{font-size:19px;margin-bottom:8px}
+.three p,.contact p{color:var(--soft);font-size:16px}
+.contact{text-align:center;padding:52px 24px}
+.contact p{margin:12px 0 26px}
+footer{border-top:1px solid var(--line);padding:22px 0 40px;font-size:13px;color:var(--soft)}
+@media(max-width:780px){.product,.three{grid-template-columns:1fr}.product{padding:24px}.hero{padding:40px 0 64px}section{padding-bottom:64px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><a class="mark" href="/">Bit<b>Value</b></a><a class="btn" href="#contact">Contact</a></header>
+<main>
+<div class="hero">
+  <h1>Useful software, designed with care.</h1>
+  <p class="lead">BitValue is an independent software company in London. We design and build web and mobile products.</p>
+  <div class="row"><a class="btn main" href="#product">See our product</a><a class="btn" href="#contact">Get in touch</a></div>
+</div>
+<section id="product">
+  <div class="card product">
+    <div>
+      <div class="tag">Live now</div>
+      <h2>Feedara</h2>
+      <p>Can AI assistants read your store? Feedara audits an online shop the way they see it, shows what they cannot read and gives you the fix for each gap.</p>
+      <a class="btn main" href="https://feedara.ai">Visit feedara.ai</a>
+    </div>
+    <figure><img src="feedara-report.jpg" width="534" height="606" alt="A Feedara report showing a readiness score and six areas"><figcaption>An example report on a test shop.</figcaption></figure>
+  </div>
+</section>
+<section>
+  <h2>How we work</h2>
+  <div class="three">
+    <div class="card"><h3>Design first</h3><p>Clear screens and plain words, so a product makes sense the first time you open it.</p></div>
+    <div class="card"><h3>Small and focused</h3><p>Each product takes on one real problem and aims to solve it properly.</p></div>
+    <div class="card"><h3>Straight with you</h3><p>We say what a product does and where its limits are.</p></div>
+  </div>
+</section>
+<section id="contact">
+  <div class="card contact">
+    <h2>Say hello</h2>
+    <p>Questions about our products or working together? Write to us.</p>
+    <a class="btn main" href="mailto:hello@bitvalue-ltd.uk">hello@bitvalue-ltd.uk</a>
+  </div>
+</section>
+</main>
+<footer>&copy; 2026 BitValue Ltd, registered in England and Wales, company number 17504924. Registered office: 128 City Road, London, United Kingdom, EC1V 2NX.</footer>
+</div>
+</body>
+</html>
